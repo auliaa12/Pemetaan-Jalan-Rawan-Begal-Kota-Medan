@@ -1,0 +1,62 @@
+.map-legend {
+    background: var(--bg-primary);
+    border: 1px solid var(--border-color);
+    padding: 1.25rem;
+    border-radius: var(--border-radius-sm);
+    margin-bottom: 1.5rem;
+    box-shadow: var(--shadow-sm);
+}
+
+.map-legend h3 {
+    color: var(--text-primary);
+    margin-bottom: 1rem;
+    font-size: 1.1rem;
+}
+
+.legend-items {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.legend-marker {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    border: 2px solid var(--bg-primary);
+    box-shadow: var(--shadow-sm);
+}
+
+.legend-marker.high {
+    background: var(--risk-high);
+}
+
+.legend-marker.medium {
+    background: var(--risk-medium);
+}
+
+.legend-marker.low {
+    background: var(--risk-low);
+}
+
+.legend-item span {
+    font-size: 0.9rem;
+    color: var(--text-primary);
+}
+
+.legend-info {
+    padding-top: 0.75rem;
+    border-top: 1px solid var(--border-color);
+}
+
+.legend-info p {
+    color: var(--text-secondary);
+    line-height: 1.4;
+}
